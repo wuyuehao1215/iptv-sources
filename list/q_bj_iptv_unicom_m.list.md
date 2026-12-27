@@ -140,4 +140,4 @@
 | 134 | 嘉佳卡通 | IPv4 直链 | <rtp://239.3.1.147:9268> |
 | 135 | 山东教育 | IPv4 直链 | <rtp://239.3.1.52:4120> |
 
-Updated at **Sun Dec 27 2026 17:40:37 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sun Dec 27 2026 21:45:42 GMT+0000 (Coordinated Universal Time)**
